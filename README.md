@@ -1,3 +1,7 @@
+## 📸 Dashboard Preview
+
+![Cloud Infrastructure Monitoring Dashboard](screenshots/dashboard.png)
+
 # ☁️ Cloud Infrastructure Monitoring Dashboard
 
 A Python-based infrastructure monitoring dashboard built with Streamlit to monitor system health, resource utilization, and network connectivity in real time.
